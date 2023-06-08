@@ -1,7 +1,7 @@
 1. Open your spreadsheet, which is in CSV format. Ignore the message about "Possible Data Loss," it's no big deal.
 2. Navigate to the [IDOE GPS website](https://indianagps.doe.in.gov/).
 3. If it leads you through some sort of orientation, feel free to click on "Skip" to get to the main page.
-4. Click on the "🔎 Search" tab and start typing the name of the school corporation you want to add data for. When it appears in the list, click on it. For the purposes of this example, we'll use "Penn-Harris-Madison School Corporation."
+4. Click on the "🔎 Search" tab and start typing the name of the school corporation you want to add data for. When it appears in the list, click on it. For the purposes of this example, we'll use "Penn-Harris-Madison School Corporation." You can find the name of the school district in the `leaname` column ("LEA" stands for Local Educational Agency, or school district/corporation).
 
 ![Search for the school corporation](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/search.png)
 
