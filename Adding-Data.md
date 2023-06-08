@@ -1,5 +1,3 @@
-# How to add data
-
 1. Open your spreadsheet, which is in CSV format. Ignore the message about "Possible Data Loss," it's no big deal.
 2. Navigate to the [IDOE GPS website](https://indianagps.doe.in.gov/).
 3. If it leads you through some sort of orientation, feel free to click on "Skip" to get to the main page.
@@ -11,19 +9,19 @@
 
 ![Find the percentage of students who qualify for free and reduced lunch](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/far.png)
 
-We want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 22.53%, we want to enter 0.2253 in the spreadsheet under `frl_pct`.
+We want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 22.53%, we want to enter 0.2253 in the spreadsheet under `frl_pct`. If there is no value, enter `NA`.
 
 ![Enter the percentage of students who qualify for free and reduced lunch](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/far2.png)
 
-2. Now identify the percentage of students in the 3rd grade who have scored proficient or above on the IREAD-3 test. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 88.33%, we want to enter 0.883 in the spreadsheet under `3rd_ela`.
+2. Now identify the percentage of students in the 3rd grade who have scored proficient or above on the IREAD-3 test. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 88.33%, we want to enter 0.883 in the spreadsheet under `3rd_ela`. If there is no value, enter `NA`.
 
 ![Find the percentage of students who scored proficient or above on the IREAD-3 test](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/iread.png)
 
-3. Next, identify the percentage of 6th graders meeting their math growth rates. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 41.9%, we want to enter 0.419 in the spreadsheet under `6th_math`.
+3. Next, identify the percentage of 6th graders meeting their math growth rates. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 41.9%, we want to enter 0.419 in the spreadsheet under `6th_math`. If there is no value, enter `NA`.
 
 ![Find the percentage of students who scored proficient or above on the 6th grade math test](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/6th_math.png)
 
-4. Lastly, identify the percentage of 12th grade students who have completed graduation pathways requirements. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 96.4%, we want to enter 0.964 in the spreadsheet under `12th_comp`.
+4. Lastly, identify the percentage of 12th grade students who have completed graduation pathways requirements. Again, we want it as a decimal number, so just move the decimal point over two places to the left. For example, if the percentage is 96.4%, we want to enter 0.964 in the spreadsheet under `12th_comp`. If there is no value, enter `NA`.
 
 ![Find the percentage of students who have completed graduation pathways requirements](https://raw.githubusercontent.com/jeremyfprice/district-opportunity-score/main/images/12th_comp.png)
 
